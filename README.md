@@ -46,9 +46,13 @@ Target variable: `y` (yes / no). The data is imbalanced (~11% subscribe).
 
 ## 📁 Project Structure
 │── streamlit_app.py
+
 │── model.pkl
+
 │── model_columns.pkl
+
 │── requirements.txt
+
 │── README.md
 
 ## 🔗 Live App
